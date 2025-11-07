@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Priscila Luz - Desenvolvedora Web. Projetos em HTML, CSS, JavaScript, Node.js.">
+  <title>Portfólio Priscila Luz</title>
+  <link rel="icon" type="image/x-icon" href="favicon1.ico">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Foto e nome -->
+  <section id="intro">
+    <div class="intro-container">
+        <div class="intro-left">
+            <img src="assets/img/priscila.png" alt="Foto de Priscila Luz" class="profile-pic">
+        </div>
+        <div class="intro-right">
+            <h1><span class="highlight">&lt;</span>Priscila Luz<span class="highlight">/&gt;</span></h1>
+            <h2>Analista e Desenvolvedora de Sistemas</h2>
+            <p>Transformo código em experiências digitais fluidas, responsivas e intuitivas.</p>
+            <a href="#projetos" class="btn">Ver Projetos</a>
+        </div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2><span class="highlight">&lt;</span>Sobre Mim<span class="highlight">/&gt;</span></h2>
+    <p>Formada em Análise e Desenvolvimento de Sistemas, atuo como desenvolvedora Full Stack. Tenho experiência em linguagens de programação como Python, C# e JavaScript, aplicadas tanto no desenvolvimento back-end quanto na construção de aplicações web completas.
+        No front-end, atuo com HTML, CSS e frameworks modernos como Vue.js e Bootstrap, criando interfaces intuitivas, responsivas e focadas na experiência do usuário. No back-end, desenvolvo aplicações robustas utilizando C#, Python e Node.js, construindo APIs bem estruturadas, seguras e performáticas. Também possuo experiência em bancos de dados relacionais, incluindo MySQL e PostgreSQL, com foco em modelagem eficiente e consultas otimizadas.
+        Trabalho seguindo boas práticas de engenharia de software, metodologias ágeis e análise de requisitos, sempre priorizando código limpo, reutilizável e de fácil manutenção. Sou movida por desafios, aprendizado contínuo e pela oportunidade de transformar ideias em soluções digitais que geram impacto real.</p>
+  </section>
+
+  <section id="habilidades">
+    <h2><span class="highlight">&lt;</span>Habilidades<span class="highlight">/&gt;</span></h2>
+
+    <div class="skills-desktop d-none d-md-flex justify-content-center flex-wrap gap-4">
+        <!-- Todas as logos aparecem juntas no desktop-->
+        <img src="assets/img/html.png" alt="HTML" class="skill-logo">
+        <img src="assets/img/css.png" alt="CSS" class="skill-logo">
+        <img src="assets/img/js.png" alt="JS" class="skill-logo">
+        <img src="assets/img/bootstrap.png" alt="Bootstrap" class="skill-logo">
+        <img src="assets/img/vue.png" alt="Vue.js" class="skill-logo">
+        <img src="assets/img/nodejs.png" alt="Node.js" class="skill-logo">
+        <img src="assets/img/python.png" alt="Python" class="skill-logo">
+        <img src="assets/img/csharp.png" alt="C#" class="skill-logo">
+        <img src="assets/img/github.png" alt="Github" class="skill-logo">
+        <img src="assets/img/mysql.png" alt="Mysql" class="skill-logo">
+        <img src="assets/img/postgresql.png" alt="Postgresql" class="skill-logo">
+        <img src="assets/img/canva.png" alt="Canva" class="skill-logo">
+    </div>
+
+    <!-- Carrossel mobile -->
+    <div id="skillsCarousel" class="carousel slide d-md-none" data-bs-ride="carousel">
+        <div class="carousel-inner"></div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#skillsCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#skillsCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+    </div>
+    </section>
+
+  <section id="projetos">
+    <h2><span class="highlight">&lt;</span>Projetos<span class="highlight">/&gt;</span></h2>
+    <div class="projetos-container">
+       <div class="card">
+        <h3>Arte Entrelaçada</h3>
+        <p>E-commerce de quadros de String Art</p>
+        <a href="https://github.com/PriscilaNegro/StringSite" target="_blank">Ver Projeto</a>
+      </div>
+
+      <div class="card">
+        <h3>My Memory </h3>
+        <p>Aplicativo para organização de objetos pessoais, com autenticação JWT e foco em usabilidade.</p>
+        <a href="https://github.com/PriscilaNegro/My_Memory" target="_blank">Ver Projeto</a>
+      </div>
+
+      <div class="card">
+        <h3>4Devs</h3>
+        <p>Sistema de suporte técnico com integração de IA. Projeto acadêmico focado em eficiência e automação.</p>
+        <a href="https://github.com/PriscilaNegro/Frontend-PIMIV" target="_blank">Ver Projeto</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2><span class="highlight">&lt;</span>Contato<span class="highlight">/&gt;</span></h2>
+    <p>Entre em contato para parcerias, projetos ou oportunidades.</p>
+    <div class="links-contato">
+      <a href="mailto:priscila.luzngr@gmail.com">E-mail</a>
+      <a href="https://wa.me/5516999617297" target="_blank">WhatsApp</a>
+      <a href="https://www.linkedin.com/in/priscila-luz-negro/ " target="_blank">LinkedIn</a>
+      <a href="https://github.com/PriscilaNegro" target="_blank">GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 - Desenvolvido por Priscila Luz</p>
+  </footer>
+
+</body>
+</html>
